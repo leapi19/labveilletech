@@ -2,87 +2,87 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/jp/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/</loc>
     <lastmod>2025-02-01T10:00:00-03:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/"
+                href="http://localhost:1313/labveilletech/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
-                href="http://localhost:1313/jp/"
+                href="http://localhost:1313/labveilletech/jp/"
                 />
   </url><url>
-    <loc>http://localhost:1313/jp/posts/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/posts/</loc>
     <lastmod>2025-02-01T10:00:00-03:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/posts/"
+                href="http://localhost:1313/labveilletech/posts/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
-                href="http://localhost:1313/jp/posts/"
+                href="http://localhost:1313/labveilletech/jp/posts/"
                 />
   </url><url>
-    <loc>http://localhost:1313/jp/tags/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/tags/</loc>
     <lastmod>2025-02-01T10:00:00-03:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/tags/"
+                href="http://localhost:1313/labveilletech/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
-                href="http://localhost:1313/jp/tags/"
+                href="http://localhost:1313/labveilletech/jp/tags/"
                 />
   </url><url>
-    <loc>http://localhost:1313/jp/tags/%E3%81%AB%E3%82%83%E3%83%BC/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/tags/%E3%81%AB%E3%82%83%E3%83%BC/</loc>
     <lastmod>2025-02-01T10:00:00-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/jp/posts/mysterious-meow/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/posts/mysterious-meow/</loc>
     <lastmod>2025-02-01T10:00:00-03:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/posts/mysterious-meow/"
+                href="http://localhost:1313/labveilletech/posts/mysterious-meow/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
-                href="http://localhost:1313/jp/posts/mysterious-meow/"
+                href="http://localhost:1313/labveilletech/jp/posts/mysterious-meow/"
                 />
   </url><url>
-    <loc>http://localhost:1313/jp/posts/friends/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/posts/friends/</loc>
     <lastmod>2025-01-29T21:05:11-03:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/posts/friends/"
+                href="http://localhost:1313/labveilletech/posts/friends/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
-                href="http://localhost:1313/jp/posts/friends/"
+                href="http://localhost:1313/labveilletech/jp/posts/friends/"
                 />
   </url><url>
-    <loc>http://localhost:1313/jp/tags/%E3%82%B4%E3%82%B4/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/tags/%E3%82%B4%E3%82%B4/</loc>
     <lastmod>2025-01-29T21:05:11-03:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/jp/categories/</loc>
+    <loc>http://localhost:1313/labveilletech/jp/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-us"
-                href="http://localhost:1313/categories/"
+                href="http://localhost:1313/labveilletech/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ja-jp"
-                href="http://localhost:1313/jp/categories/"
+                href="http://localhost:1313/labveilletech/jp/categories/"
                 />
   </url>
 </urlset>

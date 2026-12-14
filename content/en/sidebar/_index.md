@@ -1,7 +1,7 @@
 ---
 headless: true
 icon-use-flower-shape: false
-icon-path: "/icon.png"
+icon-path: "/labveilletech/icon.png"
 links:
     - link: "https://itch.io"
       name: "itch.io"

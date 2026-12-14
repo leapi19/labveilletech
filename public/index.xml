@@ -1,30 +1,37 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>cat blog!!</title>
-		<link>http://localhost:1313/</link>
-		<description>Recent content on cat blog!!</description>
+		<title>Ma veille technologique</title>
+		<link>http://localhost:1313/labveilletech/</link>
+		<description>Recent content on Ma veille technologique</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
 		
 		
 		
 		
-			<lastBuildDate>Sat, 01 Feb 2025 10:00:00 -0300</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/labveilletech/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>À propos</title>
+				<link>http://localhost:1313/labveilletech/about/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/labveilletech/about/</guid>
+				<description>&lt;p&gt;## Mon domaine de veille&lt;/p&gt;&#xA;&lt;p&gt;**Design d&amp;rsquo;expériences numériques pour la musique live** : comment la technologie change la façon de découvrir, vivre et partager la musique, avant, pendant et après un concert. Autrement dit : l&amp;rsquo;UX/UI des festivals, des concerts et des plateformes d&amp;rsquo;écoute.&lt;/p&gt;&#xA;&lt;p&gt;**Sous-domaines**&lt;/p&gt;&#xA;&lt;p&gt;1. Apps et parcours festival (billetterie, programme, plans, sécurité)&lt;/p&gt;&#xA;&lt;p&gt;2. Streaming et découverte musicale&lt;/p&gt;&#xA;&lt;p&gt;3. Concerts en réalité virtuelle et augmentée&lt;/p&gt;&#xA;&lt;p&gt;4. Salles et scènes immersives (écrans 360°, audio spatial)&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>mysterious meow</title>
-				<link>http://localhost:1313/posts/mysterious-meow/</link>
+				<link>http://localhost:1313/labveilletech/posts/mysterious-meow/</link>
 				<pubDate>Sat, 01 Feb 2025 10:00:00 -0300</pubDate>
-				<guid>http://localhost:1313/posts/mysterious-meow/</guid>
+				<guid>http://localhost:1313/labveilletech/posts/mysterious-meow/</guid>
 				<description>&lt;h2 id=&#34;meow&#34;&gt;meow&lt;/h2&gt;&#xA;&lt;p&gt;meow&amp;hellip; meow rawr, meow meow meow!&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>friends!!</title>
-				<link>http://localhost:1313/posts/friends/</link>
+				<link>http://localhost:1313/labveilletech/posts/friends/</link>
 				<pubDate>Wed, 29 Jan 2025 21:05:11 -0300</pubDate>
-				<guid>http://localhost:1313/posts/friends/</guid>
+				<guid>http://localhost:1313/labveilletech/posts/friends/</guid>
 				<description>&lt;p&gt;meow rawr meow meow, rawr!&lt;/p&gt;</description>
 			</item>
 	</channel>
